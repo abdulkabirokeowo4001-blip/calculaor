@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <section class="main-background">
+        <div class="calc-background">
+            <div class="calc-top-background">
+                <h2>calc</h2>
+                <div class="theme-container">
+                    <p>THEME</p>
+                    <div class="theme-control-background">
+                        <div class="theme-num-btn">
+                            <p>1</p>
+                            <p>2</p>
+                            <p>3</p>
+                        </div>
+                        <div class="indicator-background">
+                            <div class="indicator"></div>
+                        </div>
+
+
+                    </div>
+                    
+
+                </div>
+
+            </div>
+            <dpiv class="screen-background">
+                <div class="screen" id='screen'>
+
+                    <div id="screenContainer" >
+                        
+                    </div>
+                    <div id="showSign">
+                        
+                    </div>
+                     <div id="secondScreenContainer" >
+                        
+                    </div>
+                </div>
+
+            </div>
+            <div class="keyboard-background">
+                <div class="keyboard-container">
+                    <section class="first-2-column">
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">7</button>
+                            <button  onclick="displayNumber(this)">8</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">4</button>
+                            <button  onclick="displayNumber(this)">5</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button id="num1" onclick="displayNumber(this)">1</button>
+                            <button onclick="displayNumber(this)">2</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">.</button>
+                            <button  onclick="displayNumber(this)">0</button>
+
+                        </div>
+
+                    </section>
+                    <section class="first-2-column">
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">9</button>
+                        <button  onclick="displaySign(this)" class="del">DEL</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">6</button>
+                            <button  onclick="displaySign(this)">+</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button  onclick="displayNumber(this)">3</button>
+                            <button  onclick="displaySign(this)">-</button>
+
+                        </div>
+                        <div class="num-container">
+                            <button  onclick="displaySign(this)">/</button>
+                            <button  onclick="displaySign(this)">*</button>
+
+                        </div>
+                    </section>
+
+
+                </div>
+                <div class="last-btn">
+                    <button onclick="eraseBtn()" class="reset-btn">RESET</button>
+                    <button  onclick="equalSign()" class="equal-to-btn">=</button>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <script src="/java.js"></script>
+    
+</body>
+</html>
